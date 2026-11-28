@@ -1,0 +1,351 @@
+```html
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>KAIROX ESPORTS // Pro Config &amp; Độ Nhạy Uy Tín</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Orbitron, Rajdhani, Be Vietnam Pro & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                        display: ['Orbitron', 'sans-serif'],
+                        tech: ['Rajdhani', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        cyber: {
+                            bg: '#07090f',
+                            card: '#0c101d',
+                            border: '#1c2541',
+                            cyan: '#00f0ff',
+                            purple: '#9d4edd',
+                            gold: '#ffd60a',
+                            pink: '#ff007f'
+                        }
+                    },
+                    animation: {
+                        'grid-move': 'gridMove 22s linear infinite',
+                        'spin-slow': 'spin 9s linear infinite',
+                        'float': 'float 5s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        gridMove: {
+                            '0%': { backgroundPosition: '0 0' },
+                            '100%': { backgroundPosition: '44px 44px' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-7px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Deep Dark Mode & Animated Cyber Grid */
+        body {
+            background-color: #07090f;
+            color: #e2e8f0;
+            background-image: 
+                radial-gradient(circle at 12% 10%, rgba(0, 240, 255, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 88% 22%, rgba(157, 78, 221, 0.11) 0%, transparent 42%),
+                radial-gradient(circle at 50% 85%, rgba(255, 214, 10, 0.05) 0%, transparent 45%);
+            overflow-x: hidden;
+        }
+
+        .animated-cyber-grid {
+            background-size: 44px 44px;
+            background-image: 
+                linear-gradient(to right, rgba(0, 240, 255, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(157, 78, 221, 0.045) 1px, transparent 1px);
+            animation: gridMove 22s linear infinite;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(12, 16, 29, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 240, 255, 0.16);
+            box-shadow: 0 10px 35px -5px rgba(0, 0, 0, 0.65);
+            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(0, 240, 255, 0.38);
+        }
+
+        /* 3D Tilt Hero Card */
+        #hero-tilt-wrapper {
+            perspective: 1200px;
+        }
+        #hero-tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.15s ease-out, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        /* Animated Neon Border Gradient */
+        .neon-border-animated {
+            position: relative;
+            border-radius: 1.75rem;
+            padding: 1.5px;
+            background: linear-gradient(125deg, #00f0ff, #9d4edd, #ffd60a, #00f0ff);
+            background-size: 300% 300%;
+            animation: borderGradientShift 6s ease infinite;
+        }
+
+        @keyframes borderGradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Neon Text Glows */
+        .glow-cyan { text-shadow: 0 0 14px rgba(0, 240, 255, 0.65); }
+        .glow-purple { text-shadow: 0 0 14px rgba(157, 78, 221, 0.75); }
+        .glow-gold { text-shadow: 0 0 14px rgba(255, 214, 10, 0.65); }
+
+        /* Cyber Buttons */
+        .btn-cyber-primary {
+            background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 50%, #9d4edd 100%);
+            background-size: 200% auto;
+            box-shadow: 0 0 22px rgba(0, 210, 255, 0.32);
+            transition: all 0.3s ease;
+        }
+        .btn-cyber-primary:hover {
+            background-position: right center;
+            box-shadow: 0 0 30px rgba(157, 78, 221, 0.65);
+            transform: translateY(-2px);
+        }
+
+        .btn-cyber-gold {
+            background: linear-gradient(135deg, #ffd60a 0%, #f59e0b 55%, #d97706 100%);
+            box-shadow: 0 0 22px rgba(255, 214, 10, 0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-cyber-gold:hover {
+            box-shadow: 0 0 32px rgba(255, 214, 10, 0.6);
+            transform: translateY(-2px);
+        }
+
+        /* Custom Scrollbar */
+        .custom-scroll::-webkit-scrollbar {
+            width: 7px;
+            height: 7px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #060811;
+            border-radius: 8px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 8px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #00f0ff;
+        }
+
+        /* Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            height: 6px;
+            background: #161e35;
+            border-radius: 999px;
+            border: 1px solid rgba(0, 240, 255, 0.25);
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 18px;
+            width: 18px;
+            border-radius: 50%;
+            background: #00f0ff;
+            box-shadow: 0 0 12px #00f0ff;
+            margin-top: -7px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body class="animated-cyber-grid min-h-screen antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- STICKY TOP NAVBAR -->
+    <header class="sticky top-0 z-40 bg-[#07090f]/88 backdrop-blur-xl border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <!-- Brand -->
+            <a href="#top" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-purple-500 to-amber-400 p-[1.5px] shadow-lg shadow-cyan-500/20">
+                    <div class="w-full h-full bg-[#07090f] rounded-[10px] flex items-center justify-center">
+                        <i class="fa-solid fa-crosshairs text-cyan-400 text-lg group-hover:rotate-90 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-display font-black text-base sm:text-lg tracking-wider bg-gradient-to-r from-cyan-300 via-purple-300 to-amber-300 bg-clip-text text-transparent">
+                        KAIROX<span class="text-white">HUB</span>
+                    </div>
+                    <div class="text-[10px] font-mono text-emerald-400 flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>ONLINE 24/7</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+                <a href="#packages" class="hover:text-cyan-400 transition-colors">Bảng Giá Dịch Vụ</a>
+                <a href="#dpi-calculator" class="hover:text-cyan-400 transition-colors">Tính Độ Nhạy / DPI</a>
+                <a href="#reviews" class="hover:text-cyan-400 transition-colors">Đánh Giá &amp; Uy Tín</a>
+            </nav>
+
+            <!-- Quick Zalo Copy / Contact -->
+            <div class="flex items-center gap-2">
+                <button onclick="copyZaloNumber()" class="px-3.5 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-300 text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer">
+                    <i class="fa-solid fa-comment-dots text-cyan-400"></i>
+                    <span class="hidden sm:inline">Zalo:</span>
+                    <span class="font-mono">0932.416.664</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 py-7 sm:py-11 space-y-14 sm:space-y-20">
+
+        <!-- =========================================================
+             1. HERO / PROFILE HEADER (3D TILT + NEON BORDER + STATS)
+        ========================================================== -->
+        <section id="hero-tilt-wrapper" class="pt-1">
+            <div id="hero-tilt-card" class="neon-border-animated shadow-2xl shadow-purple-900/20">
+                <div class="bg-[#0a0e1a]/95 rounded-[26px] p-6 sm:p-9 lg:p-10 relative overflow-hidden">
+                    <!-- Ambient Orbs -->
+                    <div class="absolute -top-28 -right-28 w-72 h-72 bg-purple-600/20 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="absolute -bottom-28 -left-28 w-72 h-72 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10 flex flex-col lg:flex-row items-center lg:items-start gap-7 lg:gap-9">
+                        <!-- Cyber Gamer Vector Avatar -->
+                        <div class="relative shrink-0">
+                            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-3xl p-[3px] bg-gradient-to-tr from-cyan-400 via-purple-500 to-amber-400 shadow-2xl shadow-cyan-500/25">
+                                <div class="w-full h-full bg-[#060811] rounded-[21px] overflow-hidden relative">
+                                    <!-- Custom Cyber Samurai/Gamer SVG Avatar -->
+                                    <svg viewBox="0 0 220 220" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                        <defs>
+                                            <linearGradient id="cyberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#090d1c"/>
+                                                <stop offset="100%" stop-color="#1c1138"/>
+                                            </linearGradient>
+                                            <linearGradient id="neonVisor" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                <stop offset="0%" stop-color="#00f0ff"/>
+                                                <stop offset="50%" stop-color="#c084fc"/>
+                                                <stop offset="100%" stop-color="#ffd60a"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <rect width="220" height="220" fill="url(#cyberBg)"/>
+                                        <!-- Tech Hexagon Grid Lines -->
+                                        <circle cx="110" cy="110" r="88" fill="none" stroke="#00f0ff" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="6 4"/>
+                                        <!-- Armored Cyber Hood -->
+                                        <path d="M38 190 C38 110, 65 48, 110 48 C155 48, 182 110, 182 190 Z" fill="#131b33" stroke="#00f0ff" stroke-width="2.5"/>
+                                        <path d="M56 190 C56 120, 78 66, 110 66 C142 66, 164 120, 164 190 Z" fill="#070a14"/>
+                                        <!-- Samurai Cyber Horns -->
+                                        <path d="M68 62 L44 30 L82 52 Z" fill="#ffd60a"/>
+                                        <path d="M152 62 L176 30 L138 52 Z" fill="#ffd60a"/>
+                                        <!-- Glowing Tactical Visor -->
+                                        <polygon points="66,104 154,104 144,126 76,126" fill="url(#neonVisor)"/>
+                                        <line x1="80" y1="115" x2="140" y2="115" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+                                        <!-- Mask Respirator -->
+                                        <polygon points="84,138 136,138 128,164 92,164" fill="#1e293b" stroke="#9d4edd" stroke-width="2"/>
+                                        <line x1="96" y1="148" x2="124" y2="148" stroke="#00f0ff" stroke-width="2"/>
+                                        <line x1="100" y1="156" x2="120" y2="156" stroke="#00f0ff" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <!-- Live Status Pill -->
+                            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-[#090d1c] border border-emerald-400/50 shadow-lg flex items-center gap-1.5 whitespace-nowrap">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                <span class="text-[11px] font-bold text-emerald-300">Đang Online • Nhận Đơn</span>
+                            </div>
+                        </div>
+
+                        <!-- Profile Details & Social Actions -->
+                        <div class="flex-1 text-center lg:text-left space-y-4">
+                            <!-- Verified Badges -->
+                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                                <span class="px-3 py-1 rounded-lg bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-400/40 text-cyan-300 text-xs font-display font-bold tracking-wider uppercase flex items-center gap-1.5">
+                                    <i class="fa-solid fa-shield-check text-amber-400"></i>
+                                    PRO CONFIG &amp; SENSITIVITY VERIFIED
+                                </span>
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-300 text-xs font-semibold">
+                                    <i class="fa-solid fa-crown mr-1"></i> Top 1 Config Creator
+                                </span>
+                            </div>
+
+                            <!-- Title & Bio -->
+                            <div>
+                                <h1 class="font-display text-2xl sm:text-4xl font-black text-white tracking-wide">
+                                    KAIROX <span class="bg-gradient-to-r from-cyan-400 via-purple-400 to-amber-300 bg-clip-text text-transparent">ESPORTS LAB</span>
+                                </h1>
+                                <p class="text-slate-300 text-sm sm:text-base max-w-2xl mt-2.5 leading-relaxed">
+                                    Chuyên gia tinh chỉnh <strong class="text-cyan-300">Độ Nhạy &amp; DPI chuẩn từng dòng máy</strong>, tối ưu hệ thống giảm giật lag (<code class="text-purple-300 bg-slate-900 px-1.5 py-0.5 rounded text-xs">classes.dex</code> / <code class="text-amber-300 bg-slate-900 px-1.5 py-0.5 rounded text-xs">Config Regedit Sạch</code>) và khóa FPS mượt mà, bảo mật tuyệt đối 100%.
+                                </p>
+                            </div>
+
+                            <!-- Direct Contact Buttons (Zalo Copy + Zalo Link + TikTok + YouTube) -->
+                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+                                <button onclick="copyZaloNumber()" class="px-4 py-2.5 rounded-xl btn-cyber-primary text-slate-950 font-extrabold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-copy"></i>
+                                    <span>Copy SĐT Zalo: 0932.416.664</span>
+                                </button>
+
+                                <a href="https://zalo.me/g/wjsq5evgvesz8ztmg1z8" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-blue-600/20 hover:bg-blue-600/35 border border-blue-400/40 text-blue-300 hover:text-white text-xs sm:text-sm font-bold flex items-center gap-2 transition-all">
+                                    <i class="fa-solid fa-paper-plane text-blue-400"></i>
+                                    <span>Mở Chat Zalo</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Trust Metrics Column -->
+                        <div class="w-full lg:w-64 grid grid-cols-3 lg:grid-cols-1 gap-3 shrink-0">
+                            <div class="bg-[#060811]/90 border border-cyan-500/25 rounded-2xl p-3.5 text-center lg:text-right">
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Tỷ Lệ Headshot / Win</div>
+                                <div class="font-display text-xl sm:text-2xl font-black text-cyan-400 glow-cyan mt-0.5">86.4%</div>
+                            </div>
+                            <div class="bg-[#060811]/90 border border-purple-500/25 rounded-2xl p-3.5 text-center lg:text-right">
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Khách Hàng Hài Lòng</div>
+                                <div class="font-display text-xl sm:text-2xl font-black text-purple-400 glow-purple mt-0.5">4,850+</div>
+                            </div>
+                            <div class="bg-[#060811]/90 border border-amber-500/25 rounded-2xl p-3.5 text-center lg:text-right">
+                                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Phản Hồi Siêu Tốc</div>
+                                <div class="font-display text-lg sm:text-xl font-black text-amber-400 glow-gold mt-0.5 flex items-center justify-center lg:justify-end gap-1.5">
+                                    <i class="fa-solid fa-bolt text-sm"></i>
+                                    <span>&lt; 2 PHÚT</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             2. BẢNG GIÁ & GÓI DỊCH VỤ GAMING (CONFIG & ĐỘ NHẠY)
+        ========================================================== -->
+        <section id="packages" class="space-y-8">
+            <div class="text-center max-w-2xl mx-auto space-y-2.5">
+                <span class="inline-block px-3.5 py-1 round# ipa
+w
